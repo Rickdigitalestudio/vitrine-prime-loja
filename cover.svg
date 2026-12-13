@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3e6"/><stop offset=".55" stop-color="#ffe0c2"/><stop offset="1" stop-color="#ffc890"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9a3d"/><stop offset="1" stop-color="#e85d0c"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#33465e"/><stop offset="1" stop-color="#1c2531"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1080" cy="40" r="250" fill="#ffffff" opacity=".3"/>
+  <circle cx="60" cy="610" r="210" fill="#f47b20" opacity=".18"/>
+  <text x="90" y="148" font-family="Helvetica,Arial,sans-serif" font-size="28" letter-spacing="9" fill="#b34a08" font-weight="bold">LOJA CONCEITO · MODA + ESPORTE</text>
+  <text x="86" y="244" font-family="Helvetica,Arial,sans-serif" font-size="94" fill="#1c2531" font-weight="bold">Vitrine <tspan fill="#e85d0c">Prime</tspan></text>
+  <text x="90" y="316" font-family="Helvetica,Arial,sans-serif" font-size="34" fill="#4c3a2c">Curadoria enxuta, catálogo interativo</text>
+  <text x="90" y="362" font-family="Helvetica,Arial,sans-serif" font-size="34" fill="#4c3a2c">e sacola que fecha no WhatsApp.</text>
+  <rect x="90" y="420" width="330" height="58" rx="16" fill="url(#ink)"/>
+  <text x="255" y="458" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="bold" fill="#ffffff">Estúdio Rick Digital</text>
+  <g font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="bold">
+    <rect x="90" y="512" width="128" height="44" rx="22" fill="#ffffff"/><text x="154" y="541" text-anchor="middle" fill="#b34a08">Moda</text>
+    <rect x="232" y="512" width="150" height="44" rx="22" fill="#ffffff"/><text x="307" y="541" text-anchor="middle" fill="#0e7c7b">Esporte</text>
+    <rect x="396" y="512" width="116" height="44" rx="22" fill="#ffffff"/><text x="454" y="541" text-anchor="middle" fill="#1c2531">Tech</text>
+  </g>
+  <!-- cartão principal: tênis -->
+  <g transform="translate(700,86) rotate(-3)">
+    <rect width="400" height="330" rx="30" fill="#fffdfb"/>
+    <rect x="24" y="24" width="352" height="216" rx="22" fill="#ffeedd"/>
+    <rect x="24" y="24" width="118" height="36" rx="18" fill="#1c2531"/>
+    <text x="83" y="49" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="bold" fill="#ffffff">DESTAQUE</text>
+    <g transform="translate(58,58) scale(2.35)">
+      <path d="M14 62q26-4 40-18l14-16q4-4 9 0l7 8q18 6 28 12q8 5 6 12l-2 6H18q-6 0-6-6z" fill="url(#orange)"/>
+      <path d="M12 68h108q4 0 4 5t-4 5H16q-6 0-6-6z" fill="#1c2531"/>
+      <path d="M12 68h108v4H12z" fill="#ffffff"/>
+      <path d="M58 42l10-8M66 48l10-8M74 54l10-7" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <text x="28" y="282" font-family="Helvetica,Arial,sans-serif" font-size="29" font-weight="bold" fill="#1c2531">Tênis Corrida Vento</text>
+    <text x="28" y="314" font-family="Helvetica,Arial,sans-serif" font-size="27" font-weight="bold" fill="#e85d0c">R$ 299,90</text>
+  </g>
+  <!-- cartão relógio -->
+  <g transform="translate(880,392) rotate(4)">
+    <rect width="250" height="190" rx="26" fill="url(#ink)"/>
+    <rect x="92" y="18" width="66" height="104" rx="18" fill="url(#orange)"/>
+    <rect x="101" y="27" width="48" height="86" rx="13" fill="#10161f"/>
+    <text x="125" y="78" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="bold" fill="#ffb25e">10:09</text>
+    <text x="125" y="152" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Relógio Pulso</text>
+    <text x="125" y="178" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="20" font-weight="bold" fill="#ffb25e">R$ 349,90</text>
+  </g>
+  <g transform="translate(648,430) rotate(-5)">
+    <rect width="220" height="150" rx="24" fill="#ffffff"/>
+    <path d="M52 34a42 38 0 0 1 84 0z" fill="url(#orange)" transform="translate(16,6)"/>
+    <path d="M38 78h124q12 0 12 10t-12 10H58q-20 0-20-20z" fill="#1c2531"/>
+    <text x="110" y="132" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="bold" fill="#1c2531">Boné Prime</text>
+  </g>
+</svg>
